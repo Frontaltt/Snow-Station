@@ -35,17 +35,17 @@
 
 | Файл | Размер |
 |---|---|
-| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик 1.0.2, сборка 08.12.2026 | 308,1 МБ |
+| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик 1.0.3, сборка 08.12.2026 | 308,1 МБ |
 | [SnowStation_trailer_v13_60fps_1080p.mp4](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4) — трейлер | 117,8 МБ |
 
-Версия **1.0.2** — патч к 1.0: книги больше не висят в воздухе на полке, сейв пишется атомарно, «в доме» считается по одному объёму, доделана английская локализация и Rich Presence; заливка снежного поля ускорена в 30 раз (−97 % на один flush). [Что именно изменилось →](https://github.com/Frontaltt/Snow-Station/releases/tag/v1.0.2)
+Версия **1.0.3** — про слабые ПК: при первом запуске игра сама ставит пресет по видеокарте (встройка и GTX 700/900 — низкий, GTX 10xx/16xx — средний, RTX 20xx и новее — высокий), низкий пресет стал легче (рендер 0,50, без MSAA, FSR2 и теней) и на 5060 Ti даёт 289 FPS против 127 на высоком, у PerformanceGuard появился четвёртый шаг, а `SnowStation-safe.cmd` запускает игру на OpenGL, если Vulkan не работает. [Что именно изменилось →](https://github.com/Frontaltt/Snow-Station/releases/tag/v1.0.3)
 
 Файлы больше 100 МБ лежат в [релизах](https://github.com/Frontaltt/Snow-Station/releases), а не в дереве репозитория — ограничение GitHub на размер одного файла. Исходный код здесь не публикуется.
 
 ## Системные требования
 
 - Windows 10/11 x64
-- Видеокарта с поддержкой Vulkan или Direct3D 12
+- Видеокарта с поддержкой Vulkan или Direct3D 12; если Vulkan не работает — рядом с exe лежит `SnowStation-safe.cmd` (OpenGL, низкий пресет)
 - 8 ГБ ОЗУ, ~1 ГБ на диске
 
 ## Установка
@@ -68,6 +68,8 @@ A first-person atmospheric horror set in a single location: no open world to run
 
 **Included:** eight observation times per day with real consequences · the station as a machine you keep alive by hand — diesel, firewood, crates, doors, the radio · short diegetic mini-games (splitting logs, opening a can, reading a gauge) · wind, hum and almost no music · and a guest who does not follow the schedule.
 
-**Download** (v1.0.2, build 08.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
+Runs on older GPUs: the quality preset is picked automatically from the video card, and `SnowStation-safe.cmd` next to the exe launches the OpenGL fallback if Vulkan is unavailable.
+
+**Download** (v1.0.3, build 08.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
 
 **Requires:** Windows 10/11 x64, a Vulkan or Direct3D 12 capable GPU, 8 GB RAM, ~1 GB disk.
