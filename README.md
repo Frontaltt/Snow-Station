@@ -37,8 +37,10 @@
 
 | Файл | Размер |
 |---|---|
-| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик 1.0, сборка 07.12.2026 | 307,4 МБ |
+| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик 1.0.1 (патч к 1.0), сборка 07.12.2026 | 307,8 МБ |
 | [SnowStation_trailer_v13_60fps_1080p.mp4](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4) — трейлер | 117,8 МБ |
+
+Версия **1.0.1** — патч к 1.0: поправлены подпись строки в КМ-1, зависание после провала смены, щели света у наличников, чёрный провал у трубы в потолке, плафон лампы и слишком жёсткое затенение. [Что именно исправлено →](https://github.com/Frontaltt/Snow-Station/releases/tag/v1.0.1-patch)
 
 Файлы больше 100 МБ лежат в [релизах](https://github.com/Frontaltt/Snow-Station/releases), а не в дереве репозитория — ограничение GitHub на размер одного файла. Исходный код здесь не публикуется.
 
@@ -74,7 +76,7 @@ A first-person atmospheric horror set in a single location: no open world to run
 
 **Included:** eight observation times per day with real consequences · the station as a machine you keep alive by hand — diesel, firewood, crates, doors, the radio · short diegetic mini-games (splitting logs, opening a can, reading a gauge) · wind, hum and almost no music · and a guest who does not follow the schedule.
 
-**Download** (v1.0, build 07.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
+**Download** (v1.0.1, build 07.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
 
 **Community:** [Discord — discord.gg/5Q9KfYxXyx](https://discord.gg/5Q9KfYxXyx) · devlogs, dev builds, bug reports and closed beta access.
 
