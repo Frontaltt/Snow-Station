@@ -10,6 +10,8 @@
 
 Атмосферный хоррор от первого лица в одной локации: никакого бега по открытому миру, только станция, двор, машина и то, что стоит в снегу и ждёт, пока ты отвернёшься.
 
+**[Discord сервера → discord.gg/5Q9KfYxXyx](https://discord.gg/5Q9KfYxXyx)** — девлоги, дев-сборки, баг-репорты и закрытая бета.
+
 ![Станция в метель](media/shot-02.jpg)
 
 ## Что внутри
@@ -40,6 +42,12 @@
 
 Файлы больше 100 МБ лежат в [релизах](https://github.com/Frontaltt/Snow-Station/releases), а не в дереве репозитория — ограничение GitHub на размер одного файла. Исходный код здесь не публикуется.
 
+## Сообщество
+
+Девлоги, дев-сборки, баг-репорты и закрытая бета — в Discord: **[discord.gg/5Q9KfYxXyx](https://discord.gg/5Q9KfYxXyx)**
+
+Там же анонсы по всем нашим играм, скриншоты и спойлеры, а тестерам — скрытые сборки и инсайды в закрытом разделе.
+
 ## Системные требования
 
 - Windows 10/11 x64
@@ -67,5 +75,7 @@ A first-person atmospheric horror set in a single location: no open world to run
 **Included:** eight observation times per day with real consequences · the station as a machine you keep alive by hand — diesel, firewood, crates, doors, the radio · short diegetic mini-games (splitting logs, opening a can, reading a gauge) · wind, hum and almost no music · and a guest who does not follow the schedule.
 
 **Download** (v1.0, build 07.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
+
+**Community:** [Discord — discord.gg/5Q9KfYxXyx](https://discord.gg/5Q9KfYxXyx) · devlogs, dev builds, bug reports and closed beta access.
 
 **Requires:** Windows 10/11 x64, a Vulkan or Direct3D 12 capable GPU, 8 GB RAM, ~1 GB disk.
