@@ -35,10 +35,10 @@
 
 | Файл | Размер |
 |---|---|
-| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик 1.1.0, сборка 08.12.2026 | 308,1 МБ |
+| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик 1.1.1, сборка 08.12.2026 | 308,1 МБ |
 | [SnowStation_trailer_v13_60fps_1080p.mp4](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4) — трейлер | 117,8 МБ |
 
-Версия **1.1.0** — про эфир: с 23:00 чужая станция стучит ключом, и отвечать надо тем же ритмом руками — три длинных, точка, длинный, точка. Приняли — нервы в плюс, молчали до половины второго — отметка в сводке. Плюс ночной радиопеленг на передатчик метеослужбы: сила сигнала на HUD, солярка и заряд аккумулятора за находку. [Что именно изменилось →](https://github.com/Frontaltt/Snow-Station/releases/tag/v1.1.0)
+Версия **1.1.1** — про эфир: с 23:00 чужая станция стучит ключом, и отвечать надо тем же ритмом руками — три длинных, точка, длинный, точка. Приняли — нервы в плюс, молчали до половины второго — отметка в сводке. Плюс ночной радиопеленг на передатчик метеослужбы: сила сигнала на HUD, солярка и заряд аккумулятора за находку. [Что именно изменилось →](https://github.com/Frontaltt/Snow-Station/releases/tag/v1.1.1)
 
 Файлы больше 100 МБ лежат в [релизах](https://github.com/Frontaltt/Snow-Station/releases), а не в дереве репозитория — ограничение GitHub на размер одного файла. Исходный код здесь не публикуется.
 
@@ -70,6 +70,6 @@ A first-person atmospheric horror set in a single location: no open world to run
 
 Runs on older GPUs: the quality preset is picked automatically from the video card, and `SnowStation-safe.cmd` next to the exe launches the OpenGL fallback if Vulkan is unavailable.
 
-**Download** (v1.1.0, build 08.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
+**Download** (v1.1.1, build 08.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [trailer, 40 s, 1080p60](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation_trailer_v13_60fps_1080p.mp4)
 
 **Requires:** Windows 10/11 x64, a Vulkan or Direct3D 12 capable GPU, 8 GB RAM, ~1 GB disk.
