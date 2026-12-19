@@ -10,7 +10,9 @@
 
 Атмосферный хоррор от первого лица в одной локации: никакого бега по открытому миру, только станция, двор, машина и то, что стоит в снегу и ждёт, пока ты отвернёшься.
 
-![Станция в метель](media/shot-02.jpg)
+| | |
+|---|---|
+| ![Двор станции днём](media/shot-01.jpg) | ![Изба: печь, стол, приборы](media/shot-02.jpg) |
 
 ## Что внутри
 
@@ -25,8 +27,8 @@
 
 | | |
 |---|---|
-| ![Дорога через снег](media/shot-01.jpg) | ![Двор станции](media/shot-02.jpg) |
-| ![Северное сияние](media/shot-03.jpg) | ![Кто-то за окном](media/shot-04.jpg) |
+| ![«Караван» на столе у окна](media/shot-03.jpg) | ![Он стоит за окном](media/shot-04.jpg) |
+| ![Растопленная печь](media/shot-05.jpg) | ![Метель над станцией](media/cover.jpg) |
 
 ## Скачать
 
@@ -46,8 +48,10 @@
 
 ## Установка
 
+![Мастер установки](media/setup.jpg)
+
 1. Скачать `SnowStationSetup.exe` (Linux — распаковать архив и запустить `SnowStation.sh`).
-2. Запустить, пройти мастер установки.
+2. Запустить, пройти мастер установки: язык, папка, вахта.
 3. Играть.
 
 ---
@@ -69,5 +73,3 @@ Runs on older GPUs: the quality preset is picked automatically from the video ca
 **Download** (v1.2.1, build 13.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [Linux x86_64](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz)
 
 **Requires:** Windows 10/11 x64 or Linux x86_64, a Vulkan or Direct3D 12 capable GPU, 8 GB RAM, ~1 GB disk.
-
-
