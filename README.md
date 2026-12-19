@@ -14,6 +14,14 @@
 |---|---|
 | ![Двор станции днём](media/shot-01.jpg) | ![Изба: печь, стол, приборы](media/shot-02.jpg) |
 
+## Что нового в 1.3
+
+- **Снег стал физикой, а не текстурой.** Глубина считается по всей карте: следы, тропа и расчищенное крыльцо заплывают обратно, двор держится дольше целины, по целине идёшь медленнее.
+- **Гость больше не просто стоит.** Если он заносит выход, у двери вырастает настоящий нанос — его видно, по нему можно ударить лопатой, и через него не пройти.
+- **Оптимизация.** Тени, свет и снег пересобраны: GPU занят ровно тем, что видно, дом и улица считают свет раздельно, дальние объекты уходят в дешёвые LOD. На слабых картах пресет подбирается сам.
+- **Новый вид меню и мастера установки** — минимализм: текст, воздух, один кадр станции.
+- **Багофиксы:** следы от дверей, дрожание текстур при открытии, повёрнутый стул у стола, полка в бочках второй комнаты, летающие лампы над столом, кривой снег у стены дома, катсцена с проездом сквозь столбик, Esc из книг, будка с открывающимися створками, гамма, геймпад (в том числе DualShock/DualSense на Linux).
+
 ## Что внутри
 
 - **Распорядок, а не песочница.** Восемь сроков наблюдений в сутках: пропустил — получил выговор, а не «попробуй ещё раз».
@@ -27,15 +35,15 @@
 
 | | |
 |---|---|
-| ![«Караван» на столе у окна](media/shot-03.jpg) | ![Он стоит за окном](media/shot-04.jpg) |
-| ![Растопленная печь](media/shot-05.jpg) | ![Метель над станцией](media/cover.jpg) |
+| ![Главное меню](media/menu.jpg) | ![«Караван» на столе у окна](media/shot-03.jpg) |
+| ![Он стоит за окном](media/shot-04.jpg) | ![Растопленная печь](media/shot-05.jpg) |
 
 ## Скачать
 
 | Файл | Что это |
 |---|---|
-| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик **1.2.1**, сборка 13.12.2026 | 308,2 МБ |
-| [SnowStation-linux-x86_64.tar.gz](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz) — сборка для Linux x86_64 | 308,2 МБ |
+| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик **1.3**, сборка 19.12.2026 | 309,1 МБ |
+| [SnowStation-linux-x86_64.tar.gz](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz) — сборка для Linux x86_64 | 308,8 МБ |
 
 Файлы больше 100 МБ лежат в [релизах](https://github.com/Frontaltt/Snow-Station/releases), а не в дереве репозитория — ограничение GitHub на размер одного файла. Исходный код здесь не публикуется.
 
@@ -44,7 +52,7 @@
 - Windows 10/11 x64 или Linux x86_64
 - Видеокарта с поддержкой Vulkan или Direct3D 12; если Vulkan не работает — рядом с exe лежит `SnowStation-safe.cmd` (OpenGL, низкий пресет)
 - 8 ГБ ОЗУ, ~1 ГБ на диске
-- Геймпад не обязателен, но поддерживается: раскладка, навигация по меню, вибрация
+- Геймпад не обязателен, но поддерживается: раскладка, навигация по меню, вибрация, авто-переключение на пад при нажатии любой кнопки
 
 ## Установка
 
@@ -66,10 +74,12 @@ And a blizzard that never stops.
 
 A first-person atmospheric horror set in a single location: no open world to run through, just the station, the yard, the truck — and the thing standing in the snow, waiting for you to turn away.
 
+**New in 1.3:** snow works as a field across the whole map (tracks and a cleared porch fill back in), the guest can bury the door under a real drift you have to dig through, lighting and shadows were rebuilt for a much lighter GPU load, plus a long list of fixes (door marks and texture jitter, tilted chair, lamps floating over the table, the opening drive-through cutscene, Esc out of books, gamma, gamepad on Linux). The menu and the installer are redesigned in a minimalist key.
+
 **Included:** eight observation times per day with real consequences · the station as a machine you keep alive by hand — diesel, firewood, crates, doors, the radio · short diegetic mini-games (splitting logs, opening a can, reading a gauge, a card game on the windowsill) · wind, hum and almost no music · and a guest who does not follow the schedule.
 
 Runs on older GPUs: the quality preset is picked automatically from the video card, and `SnowStation-safe.cmd` next to the exe launches the OpenGL fallback if Vulkan is unavailable.
 
-**Download** (v1.2.1, build 13.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [Linux x86_64](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz)
+**Download** (v1.3, build 19.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [Linux x86_64](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz)
 
 **Requires:** Windows 10/11 x64 or Linux x86_64, a Vulkan or Direct3D 12 capable GPU, 8 GB RAM, ~1 GB disk.
