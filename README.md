@@ -14,6 +14,14 @@
 |---|---|
 | ![Двор станции днём](media/shot-01.jpg) | ![Изба: печь, стол, приборы](media/shot-02.jpg) |
 
+## Что нового в 1.3.2
+
+Патч к 1.3.1: ветер полностью убран из звука, полноэкранный режим починен. Метель и заметание снега как механика остались — исчез только звук.
+
+- **Ветер в звуке убран целиком.** Четыре слоя (ровный ветер, вой, снежная крупа, «гул дома») вместе с генераторами, шиной `Wind` и ползунком «Ветер». В миксе остались шаги, дверь, печь, дизель, скрип дерева, приборы и гость.
+- **Полноэкранный режим починен.** Godot открывал фуллскрин на той же «точке», где стояло окно: при двух мониторах кадр уезжал за край экрана. Теперь окно проверяется на видимость и притягивается на свой экран, а неисправный эксклюзивный режим откатывается в обычный фуллскрин.
+- **Без чёрных полос.** `window/stretch/aspect = "expand"` — на 16:10 и 21:9 картинка заполняет экран целиком.
+
 ## Что нового в 1.3.1
 
 Патч к 1.3: проход по коду и моделям, восемь исправленных дефектов. Игровой контент и сейвы не менялись.
@@ -52,7 +60,7 @@
 
 | Файл | Что это |
 |---|---|
-| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик **1.3.1**, сборка 20.12.2026 | 309,7 МБ |
+| [SnowStationSetup.exe](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) — установщик **1.3.2**, сборка 20.12.2026 | 309,7 МБ |
 | [SnowStation-linux-x86_64.tar.gz](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz) — сборка для Linux x86_64 | 308,8 МБ |
 
 Файлы больше 100 МБ лежат в [релизах](https://github.com/Frontaltt/Snow-Station/releases), а не в дереве репозитория — ограничение GitHub на размер одного файла. Исходный код здесь не публикуется.
@@ -84,12 +92,12 @@ And a blizzard that never stops.
 
 A first-person atmospheric horror set in a single location: no open world to run through, just the station, the yard, the truck — and the thing standing in the snow, waiting for you to turn away.
 
-**New in 1.3.1:** a code pass over the whole project: eight fixed defects, no content changes, 1.3 saves still load. The snow depth no longer keeps growing with every save load, the door drift no longer hides neighbouring geometry and peaks at the door again, the localisation survives duplicate keys and covers rich text, inputs and lists, and glTF models without a metallic map stop rendering as black silhouettes. Dunes are no longer placed in the yard or on the approach — the sliver poking out of the snow is gone.\n\n**New in 1.3:** snow works as a field across the whole map (tracks and a cleared porch fill back in), the guest can bury the door under a real drift you have to dig through, lighting and shadows were rebuilt for a much lighter GPU load, plus a long list of fixes (door marks and texture jitter, tilted chair, lamps floating over the table, the opening drive-through cutscene, Esc out of books, gamma, gamepad on Linux). The menu and the installer are redesigned in a minimalist key.
+**New in 1.3.2:** wind is gone from the mix entirely — all four layers (steady wind, howl, spindrift, the indoor house rumble) with their generators, the Wind bus and the wind slider; steps, doors, stove, diesel, timber creak, instruments and the guest stay. Fullscreen is fixed for multi-monitor setups (the window used to open off-screen and look broken) and the picture now fills 16:10 and 21:9 displays without black bars. Weather and snow drifting are untouched — only the sound is gone.\n\n**New in 1.3.1:** a code pass over the whole project: eight fixed defects, no content changes, 1.3 saves still load. The snow depth no longer keeps growing with every save load, the door drift no longer hides neighbouring geometry and peaks at the door again, the localisation survives duplicate keys and covers rich text, inputs and lists, and glTF models without a metallic map stop rendering as black silhouettes. Dunes are no longer placed in the yard or on the approach — the sliver poking out of the snow is gone.\n\n**New in 1.3:** snow works as a field across the whole map (tracks and a cleared porch fill back in), the guest can bury the door under a real drift you have to dig through, lighting and shadows were rebuilt for a much lighter GPU load, plus a long list of fixes (door marks and texture jitter, tilted chair, lamps floating over the table, the opening drive-through cutscene, Esc out of books, gamma, gamepad on Linux). The menu and the installer are redesigned in a minimalist key.
 
 **Included:** eight observation times per day with real consequences · the station as a machine you keep alive by hand — diesel, firewood, crates, doors, the radio · short diegetic mini-games (splitting logs, opening a can, reading a gauge, a card game on the windowsill) · wind, hum and almost no music · and a guest who does not follow the schedule.
 
 Runs on older GPUs: the quality preset is picked automatically from the video card, and `SnowStation-safe.cmd` next to the exe launches the OpenGL fallback if Vulkan is unavailable.
 
-**Download** (v1.3.1, build 20.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [Linux x86_64](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz)
+**Download** (v1.3.2, build 20.12.2026): [installer](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStationSetup.exe) · [Linux x86_64](https://github.com/Frontaltt/Snow-Station/releases/latest/download/SnowStation-linux-x86_64.tar.gz)
 
 **Requires:** Windows 10/11 x64 or Linux x86_64, a Vulkan or Direct3D 12 capable GPU, 8 GB RAM, ~1 GB disk.
